@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer Education Centre</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: black;
+  color: yellow;
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: red;
+}
+
+header h1 {
+  color: gold;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: gold;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1581090700227-1e8b9f65d9f2') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 50px;
+}
+
+.hero button {
+  padding: 12px 25px;
+  background: gold;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* SECTION */
+section {
+  padding: 60px 50px;
+  text-align: center;
+}
+
+/* COURSES */
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.course-box {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.course-box:hover {
+  border: 1px solid gold;
+}
+
+/* WHY US */
+.why {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+/* CONTACT */
+input, textarea {
+  width: 80%;
+  padding: 10px;
+  margin: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  padding: 30px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+nav button{
+  padding: 12px 25px;
+  background: gold;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+nav button a:hover{
+  color: red;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h1>Apollo</h1>
+  <nav>
+    <button><a href="index.html">Home</a></button>
+    <button><a href="about.html">About</a></button>
+    <button><a href="#">Courses</a></button>
+    <button><a href="#">Gallery</a></button>
+    <button><a href="#">Contact</a></button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h2>Best Computer Education</h2>
+    <p>Learn software, hardware & more with experts</p>
+    <button>Get Started</button>
+    <hr>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <h2>25+ Years of Experience</h2>
+  <p>We provide high-quality computer training with practical knowledge and expert guidance.</p>
+</section>
+
+<!-- COURSES -->
+<section>
+  <h2>Our Courses</h2>
+  <div class="courses">
+    <div class="course-box">Software Training</div>
+    <div class="course-box">Accounting</div>
+    <div class="course-box">Multimedia</div>
+    <div class="course-box">Hardware & Networking</div>
+    <div class="course-box">Online Courses</div>
+    <div class="course-box">Placements</div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section>
+  <h2>Why Choose Us</h2>
+  <div class="why">
+    <div>Flexible Timing</div>
+    <div>Expert Trainers</div>
+    <div>100% Practical</div>
+    <div>Placement Support</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2>Contact Us</h2>
+  <input type="text" placeholder="Name"><br>
+  <input type="email" placeholder="Email"><br>
+  <textarea placeholder="Message"></textarea><br>
+  <button>Send</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer">
+    <div>
+      <h3>About</h3>
+      <p>Leading computer training institute.</p>
+    </div>
+
+    <div>
+      <h3>Links</h3>
+      <p>Home</p>
+      <p>Courses</p>
+      <p>Gallery</p>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>Chennai</p>
+      <p>+91 00000 00000</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
